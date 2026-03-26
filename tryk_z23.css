@@ -1,0 +1,43 @@
+﻿p#pogrubienie_Tryksza {
+    font-size: 25px;
+    font-weight: bold;
+    color: #2C5CDB;
+}
+
+p#pochylona_Tryksza {
+    font-size: 30pt;
+    font-style: italic;
+    color: #1BA16F;
+}
+
+p#index_gorny_Tryksza {
+    font-size: 1.0cm;
+    vertical-align: super;
+    color: #930F1F;
+}
+
+
+p#index_dolny_Tryksza {
+    font-size: 0.5cm;
+    vertical-align: sub;
+    color: #2F48E7;
+}
+
+
+p#mono_Tryksza {
+    font-size: 35px;
+    font-family: monospace;
+    color: #13216F;
+}
+
+
+p#powiekszenie_Tryksza {
+    font-size: larger;
+    color: #4D3EAD;
+}
+
+
+p#pomniejszenie_Tryksza {
+    font-size: smaller;
+    color: rgb(177,162,61);
+}
